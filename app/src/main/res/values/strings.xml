@@ -1,0 +1,92 @@
+<resources>
+    <string name="app_name">Gestor De Tareas 2</string>
+    <string name="volver">Volver</string>
+    <string name="nueva_tarea">Nueva tarea</string>
+
+    <string name="titulo">TÍTULO</string>
+    <string name="hint_titulo">Nombre de la tarea...</string>
+
+    <string name="descripcion">DESCRIPCIÓN</string>
+    <string name="hint_descripcion">Añade más detalles...</string>
+
+    <string name="prioridad">PRIORIDAD</string>
+
+    <string name="alta">Alta</string>
+    <string name="media">Media</string>
+    <string name="normal">Normal</string>
+
+    <string name="fecha_hora">Fecha y hora</string>
+    <string name="sin_fecha">Sin fecha asignada</string>
+
+    <string name="guardar_tarea">+ Guardar tarea</string>
+    <string name="cancelar">Cancelar</string>
+
+    <string name="system_active">⬤ Sistema activo</string>
+
+    <string name="email">Correo electrónico</string>
+    <string name="password">Contraseña</string>
+
+    <string name="login">Iniciar sesión</string>
+    <string name="create_account">Crear cuenta nueva</string>
+
+    <string name="or_continue_with">o continúa con</string>
+
+    <!-- Pantalla principal -->
+    <string name="my_tasks">Mis Tareas</string>
+    <string name="current_date">domingo, 14 de junio</string>
+    <string name="avatar_letter">U</string>
+
+    <!-- Estadísticas -->
+    <string name="default_total">8</string>
+    <string name="default_pending">5</string>
+    <string name="default_lists">3</string>
+
+    <string name="total">TOTAL</string>
+    <string name="pending">PENDIENTES</string>
+    <string name="lists">LISTAS</string>
+
+    <!-- Botones -->
+    <string name="new_task">+ Nueva tarea</string>
+    <string name="view_location">⊙ Ver ubicación</string>
+    <string name="logout">↪ Cerrar sesión</string>
+    <string name="default_counter">0</string>
+
+    <string name="mis_tareas">Mis Tareas</string>
+    <string name="fecha_actual">domingo, 14 de junio</string>
+    <string name="pendientes">PENDIENTES</string>
+    <string name="listas">LISTAS</string>
+    <string name="lista_tareas">Lista de tareas</string>
+    <string name="ver_ubicacion">⊙ Ver ubicación</string>
+    <string name="cerrar_sesion">↪ Cerrar sesión</string>
+
+    <!-- MAPA -->
+    <string name="mi_ubicacion">Mi ubicación</string>
+    <string name="mas_opciones">Más opciones</string>
+
+    <string name="acercar_mapa">Acercar mapa</string>
+    <string name="alejar_mapa">Alejar mapa</string>
+    <string name="ir_mi_ubicacion">Ir a mi ubicación</string>
+
+    <!-- BOTTOM SHEET -->
+    <string name="ubicacion_actual">Mi ubicación actual</string>
+    <string name="obteniendo_direccion">Obteniendo dirección...</string>
+    <string name="actualizando">● Actualizando...</string>
+
+    <string name="back_to_login">Regresar al Login</string>
+    <string name="create_account_title">Crear Cuenta</string>
+    <string name="create_account_subtitle">Crear Cuenta 2</string>
+    <string name="hint_name">name</string>
+    <string name="hint_lastname">lastname</string>
+    <string name="hint_password">password</string>
+    <string name="accept_terms">accept terms</string>
+    <string name="terms_conditions">terms conditions</string>
+    <string name="already_have_account">alreadyhave account</string>
+    <string name="hint_email">email</string>
+
+
+
+
+    <string name="como_llegar">Cómo llegar</string>
+    <string name="compartir">Compartir</string>
+    <string name="copiar">Copiar</string>
+</resources>

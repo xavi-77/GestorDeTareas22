@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "537432650911",
+    "project_id": "gestor-de-tareas-2-3fd00",
+    "storage_bucket": "gestor-de-tareas-2-3fd00.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:537432650911:android:560aaa50e2bca4d5e05eaa",
+        "android_client_info": {
+          "package_name": "com.example.gestordetareas2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCtiwHv63kSwSUDFWCAGLYV8gpVOyZ15fs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
